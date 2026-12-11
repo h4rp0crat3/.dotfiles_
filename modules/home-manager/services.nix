@@ -1,6 +1,9 @@
 { config, pkgs, ... }:
 
 {
+  # NOTE : Désactivé temporairement car le script `~/.dotfiles/scripts/fetch_agenda.py`
+  # n'est pas encore présent. À réactiver une fois le script créé.
+  /*
   systemd.user.services.fetch-agenda = {
     Unit = {
       Description = "Mise à jour de l'agenda IUT pour Quickshell";
@@ -24,4 +27,5 @@
       WantedBy = [ "timers.target" ];
     };
   };
+  */
 }

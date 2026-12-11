@@ -20,7 +20,10 @@
         rebase = true;
       };
       safe = {
-        directory = "*";
+        directory = [
+          "/home/harpocrate/.dotfiles"
+          "/home/harpocrate/.dotfiles/*"
+        ];
       };
       url = {
         "git@github.com:".insteadOf = "https://github.com/";

@@ -1,0 +1,23 @@
+{
+  "id": "dms",
+  "display_name": "DMS",
+  "fg": "{{colors.on_surface.default.hex}}",
+  "bg": "{{colors.surface.default.hex}}",
+  "cursor": "{{colors.primary.default.hex}}",
+  "black": "{{colors.surface_container.default.hex}}",
+  "red": "{{colors.error.default.hex}}",
+  "green": "{{colors.tertiary.default.hex}}",
+  "yellow": "{{colors.secondary.default.hex}}",
+  "blue": "{{colors.primary.default.hex}}",
+  "purple": "{{colors.tertiary_container.default.hex}}",
+  "cyan": "{{colors.secondary_container.default.hex}}",
+  "white": "{{colors.on_surface.default.hex}}",
+  "bright_black": "{{colors.outline.default.hex}}",
+  "bright_red": "{{colors.error.default.hex}}",
+  "bright_green": "{{colors.tertiary.default.hex}}",
+  "bright_yellow": "{{colors.secondary.default.hex}}",
+  "bright_blue": "{{colors.primary.default.hex}}",
+  "bright_purple": "{{colors.tertiary.default.hex}}",
+  "bright_cyan": "{{colors.secondary.default.hex}}",
+  "bright_white": "{{colors.on_surface_variant.default.hex}}"
+}

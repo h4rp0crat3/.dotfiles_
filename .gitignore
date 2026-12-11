@@ -1,0 +1,14 @@
+# Fichiers temporaires & sauvegardes d'éditeurs
+*.save
+*.save.*
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Builds et dérivation Nix
+result
+result-*
+
+# Fichiers de backup manuels
+*.bak
